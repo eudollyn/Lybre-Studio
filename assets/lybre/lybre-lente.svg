@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 820" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x2="98%" y2="100%"><stop stop-color="#4b182f"/><stop offset=".55" stop-color="#1b101b"/><stop offset="1" stop-color="#09090c"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#a2456d" stop-opacity=".71"/><stop offset="1" stop-color="#94446b" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x1="0" x2="80%" y1="0" y2="100%"><stop stop-color="#e2c5ce"/><stop offset=".23" stop-color="#33232b"/><stop offset=".47" stop-color="#100e13"/><stop offset=".67" stop-color="#a9889e"/><stop offset="1" stop-color="#23151f"/></linearGradient>
+<radialGradient id="glass" cx=".41" cy=".35" r=".65"><stop stop-color="#562435"/><stop offset=".48" stop-color="#1d1728"/><stop offset=".78" stop-color="#10101b"/><stop offset="1" stop-color="#09080f"/></radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/></filter>
+<path id="blade" d="M365 318Q417 312 452 353Q411 340 378 378L336 426Q331 371 365 318Z"/>
+</defs>
+<path fill="url(#bg)" d="M0 0h680v820H0z"/><ellipse cx="535" cy="310" rx="600" ry="410" fill="url(#halo)"/>
+<path d="m0 233 680-88m-680 490 680-144" stroke="#e8adc8" opacity=".13"/>
+<g transform="translate(6 38) rotate(-16 340 395)">
+<circle cx="340" cy="395" r="270" fill="#160e17" stroke="#826475" stroke-width="1"/>
+<circle cx="340" cy="395" r="255" fill="#100d13" stroke="#604454" stroke-width="13" stroke-dasharray="2 4"/>
+<circle cx="340" cy="395" r="238" fill="#161119" stroke="url(#rim)" stroke-width="10"/>
+<circle cx="340" cy="395" r="222" fill="none" stroke="#7e5c70" stroke-width="2"/>
+<circle cx="340" cy="395" r="204" fill="url(#glass)" stroke="url(#rim)" stroke-width="9"/>
+<circle cx="340" cy="395" r="178" fill="none" stroke="#b680a3" opacity=".46"/><circle cx="340" cy="395" r="151" fill="#100b16" stroke="#675164"/>
+<g fill="#2f1d30" stroke="#76576f" stroke-width="1.4">
+<use href="#blade"/><use href="#blade" transform="rotate(60 340 395)"/><use href="#blade" transform="rotate(120 340 395)"/><use href="#blade" transform="rotate(180 340 395)"/><use href="#blade" transform="rotate(240 340 395)"/><use href="#blade" transform="rotate(300 340 395)"/>
+</g><circle cx="340" cy="395" r="39" fill="#140a16" stroke="#7f4866" stroke-width="2"/>
+<ellipse cx="355" cy="342" rx="110" ry="33" transform="rotate(-22 355 342)" fill="#d5779e" opacity=".09"/>
+<path d="M145 305a216 216 0 0 1 345-67" fill="none" stroke="#f7bfda" stroke-width="3" opacity=".5"/>
+<path d="M493 538a212 212 0 0 1-159 67" fill="none" stroke="#c399e2" stroke-width="3" opacity=".55"/>
+</g>
+<path d="M0 0h680v820H0z" filter="url(#grain)" opacity=".12"/>
+</svg>

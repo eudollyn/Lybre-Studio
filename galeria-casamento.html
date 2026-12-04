@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galeria Privada | BLPRODUÇÕES</title>
+  <title>Galeria Privada | LYBRE Studio</title>
 
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="icon" type="image/svg+xml" href="assets/lybre/lybre-monograma.svg">
+  <link rel="apple-touch-icon" href="assets/lybre/lybre-monograma.svg">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
 
-  <meta name="description" content="Galeria privada de fotos e vídeos por BLPRODUÇÕES.">
-  <meta property="og:title" content="Galeria Privada | BLPRODUÇÕES">
+  <meta name="description" content="Galeria privada de fotos e vídeos por LYBRE Studio.">
+  <meta property="og:title" content="Galeria Privada | LYBRE Studio">
   <meta property="og:description" content="Galeria privada com prévias no site e entrega final por pastas compartilhadas no Drive.">
-  <meta property="og:image" content="logo.png">
+  <meta property="og:image" content="https://blproducoes.vercel.app/logo.png">
   <meta property="og:type" content="website">
 
   <style>
@@ -1116,7 +1116,11 @@
       .toast { font-size: 0.8rem; padding: 12px 14px; }
     }
   </style>
-</head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
+  
+<link rel="stylesheet" href="assets/lybre/site.css"></head>
 
 <body class="locked">
   <div class="noise"></div>
@@ -1124,10 +1128,10 @@
 
   <div class="gate" id="gate">
     <div class="gate-card">
-      <div class="gate-logo"><img src="logo.png" alt="BLPRODUÇÕES"></div>
+      <div class="gate-logo"><img src="assets/lybre/lybre-monograma.svg" alt="LYBRE Studio"></div>
       <span class="section-tag">Galeria privada</span>
       <h2>Acesso dos convidados.</h2>
-      <p>Digite o login e a senha enviados pela equipe da BLPRODUÇÕES. Cada evento possui um acesso próprio e a página abre somente a cobertura correspondente.</p>
+      <p>Digite o login e a senha enviados pela equipe da LYBRE Studio. Cada evento possui um acesso próprio e a página abre somente a cobertura correspondente.</p>
       <form class="gate-form" id="gateForm">
         <input type="text" id="gateLogin" placeholder="Login do evento" autocomplete="off">
         <input type="password" id="gatePass" placeholder="Senha do evento" autocomplete="off">
@@ -1168,7 +1172,7 @@
         <div class="admin-box">
           <h3 id="adminFormTitle">Dados do evento</h3>
           <div class="admin-grid">
-            <input class="full" type="text" id="adm-login" placeholder="Login dos convidados. Ex: samuel e lydia">
+            <input class="full" type="text" id="adm-login" placeholder="Login dos convidados">
             <input class="full" type="text" id="adm-casal" placeholder="Nome dos noivos / nome do evento">
             <input class="full" type="text" id="adm-data-local" placeholder="Ex: Casamento • Belo Horizonte/MG • 2026">
             <select class="full" id="adm-media-type" aria-label="Tipo de cobertura" onchange="handleMediaTypeChange(this.value)">
@@ -1176,7 +1180,7 @@
               <option value="video">Somente vídeos / filmmaker</option>
               <option value="photo">Somente fotos</option>
             </select>
-            <input class="full" type="text" id="adm-senha" placeholder="Senha dos convidados. Ex: s&m2026">
+            <input class="full" type="text" id="adm-senha" placeholder="Senha dos convidados">
             <input class="full" type="text" id="adm-capa" placeholder="URL da capa (opcional)">
             <input class="full" type="text" id="adm-whatsapp" placeholder="Link do WhatsApp de suporte">
             <textarea class="full" id="adm-descricao" placeholder="Descrição da galeria"></textarea>
@@ -1222,9 +1226,9 @@
   <header>
     <div class="container nav-content">
       <a href="index.html" class="logo-wrap" aria-label="Voltar para a página inicial">
-        <div class="logo-circle"><img src="logo.png" alt="BLPRODUÇÕES"></div>
+        <div class="logo-circle"><img src="assets/lybre/lybre-monograma.svg" alt="LYBRE Studio"></div>
         <div class="brand-mini">
-          BLPRODUÇÕES<br>
+          LYBRE Studio<br>
           DIREÇÃO VISUAL
         </div>
       </a>
@@ -1243,7 +1247,7 @@
     <section class="container hero">
       <div class="hero-grid">
         <div class="hero-copy">
-          <span class="section-tag">BLPRODUÇÕES apresenta</span>
+          <span class="section-tag">LYBRE Studio apresenta</span>
           <h1>Galeria</h1>
           <h1>Digital</h1>
 
@@ -1273,7 +1277,7 @@
         <span class="m-solid">SONHOS ATRAVÉS DO NOSSO OLHAR •</span>
         <span class="m-stroke">GALERIA PRIVADA •</span>
         <span class="m-solid">SONHOS ATRAVÉS DO NOSSO OLHAR •</span>
-        <span class="m-stroke">BLPRODUÇÕES •</span>
+        <span class="m-stroke">LYBRE Studio •</span>
       </div>
     </div>
 
@@ -1302,7 +1306,7 @@
       <div class="cta-panel">
         <div>
           <span class="section-tag">Precisa de ajuda?</span>
-          <h2 class="section-title" style="margin-bottom:12px;">Fale com a BLPRODUÇÕES.</h2>
+          <h2 class="section-title" style="margin-bottom:12px;">Fale com a LYBRE Studio.</h2>
           <p>Se alguma pasta do Drive não abrir ou se você precisar de ajuda para baixar os arquivos, envie uma mensagem para a equipe.</p>
         </div>
 
@@ -1323,7 +1327,7 @@
       <a href="https://www.instagram.com/blproducoe.s" target="_blank" class="foot-link">Instagram</a>
       <a href="https://wa.me/5531985534292" target="_blank" class="foot-link" id="footerWhatsapp">WhatsApp</a>
     </div>
-    <span class="copyright" onclick="openGalleryAdmin()">BLPRODUÇÕES © 2026 // GALERIA PRIVADA</span>
+    <span class="copyright" onclick="openGalleryAdmin()">LYBRE Studio © 2026 // GALERIA PRIVADA</span>
   </footer>
 
   <a href="https://wa.me/5531985534292" target="_blank" class="whatsapp-float" id="floatWhatsapp">WhatsApp</a>
@@ -1341,7 +1345,7 @@
     } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
     /*
-      Sistema multi-evento da BLPRODUÇÕES:
+      Sistema multi-evento da LYBRE Studio:
       - Uma única página para todos os eventos.
       - Cada documento em /galleries representa uma cobertura.
       - O convidado digita login + senha e só carrega o evento correspondente.
@@ -1365,11 +1369,11 @@
     const db = getFirestore(app);
 
     const DEFAULT_GALLERY = {
-      guestLogin: "samuel e lydia",
-      casal: "Samuel & Lydia",
-      dataLocal: "Casamento • Belo Horizonte/MG • 2026",
+      guestLogin: "",
+      casal: "Seu evento",
+      dataLocal: "Galeria privada",
       descricao: "Cobertura privada com prévias, vídeos e arquivos do evento. Obrigado por fazer parte desse dia.",
-      guestPassword: "s&m2026",
+      guestPassword: "",
       mediaType: "photo-video",
       capa: "",
       whatsapp: "https://wa.me/5531985534292?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20com%20a%20galeria%20do%20evento.",
@@ -1663,7 +1667,7 @@
         eventCover.innerHTML = `<img src="${optimizeCloudinary(galleryData.images[0], 1200, 76)}" alt="${galleryData.casal}">`;
       } else {
         eventCover.classList.add("logo-mode");
-        eventCover.innerHTML = `<img src="logo.png" alt="BLPRODUÇÕES">`;
+        eventCover.innerHTML = `<img src="assets/lybre/lybre-monograma.svg" alt="LYBRE Studio">`;
       }
     }
 
@@ -1685,14 +1689,19 @@
       validAccesses.forEach((item) => {
         const card = document.createElement("article");
         card.className = "access-card";
-        card.innerHTML = `
-          <div>
-            <small>${item.tipo}</small>
-            <strong>${item.titulo}</strong>
-            <p>${item.texto}</p>
-          </div>
-          <a href="${item.link}" target="_blank" class="btn btn-primary">Abrir</a>
-        `;
+        const copy = document.createElement("div");
+        for (const [tag, value] of [["small", item.tipo], ["strong", item.titulo], ["p", item.texto]]) {
+          const line = document.createElement(tag);
+          line.textContent = value;
+          copy.appendChild(line);
+        }
+        const link = document.createElement("a");
+        link.className = "btn btn-primary";
+        link.href = item.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Abrir";
+        card.append(copy, link);
         accessGrid.appendChild(card);
       });
     }
@@ -1718,10 +1727,13 @@
         card.type = "button";
         card.className = `photo-card ${index % 7 === 0 ? "large" : ""}`;
         card.onclick = () => openLightbox(index);
-        card.innerHTML = `
-          <img src="${optimizeCloudinary(src, index % 7 === 0 ? 1500 : 900, 74)}" alt="Prévia ${index + 1} - ${galleryData.casal}" loading="lazy">
-          <span>${videoOnly ? "Cena" : "Prévia"} ${String(index + 1).padStart(2, "0")}</span>
-        `;
+        const photo = document.createElement("img");
+        photo.src = optimizeCloudinary(src, index % 7 === 0 ? 1500 : 900, 74);
+        photo.alt = "Prévia " + (index + 1) + " - " + galleryData.casal;
+        photo.loading = "lazy";
+        const label = document.createElement("span");
+        label.textContent = (videoOnly ? "Cena " : "Prévia ") + String(index + 1).padStart(2, "0");
+        card.append(photo, label);
         previewGrid.appendChild(card);
       });
     }
@@ -1871,6 +1883,7 @@
     window.selectGalleryEvent = selectGalleryEvent;
 
     async function loadAllGalleries(showSuccess = false) {
+      if (sessionStorage.getItem(ADMIN_SESSION_KEY) !== "true") return;
       try {
         const snapshot = await getDocs(collection(db, GALLERY_COLLECTION));
         allGalleries = [];
@@ -1922,6 +1935,7 @@
     }
 
     function logoutGuestGallery() {
+      sessionStorage.removeItem(GUEST_VIEW_KEY);
       sessionStorage.removeItem(ACTIVE_GALLERY_SESSION_KEY);
       activeGalleryId = null;
       galleryData = sanitizeGallery(DEFAULT_GALLERY);
@@ -1940,28 +1954,70 @@
 
     window.logoutGuestGallery = logoutGuestGallery;
 
-    gateForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const login = normalizeCredential(gateLogin.value);
-      const pass = gatePass.value.trim();
+    const GUEST_VIEW_KEY = "lybre-guest-view-v1";
 
-      if (!login || !pass) {
+    function showGuestView(view) {
+      galleryData = sanitizeGallery(view, view.id);
+      activeGalleryId = view.id;
+      isCreatingNewEvent = false;
+      fillEvent();
+      renderAccess();
+      renderPreviews();
+      unlockGallery();
+    }
+
+    function restoreGuestView() {
+      try {
+        const cached = JSON.parse(sessionStorage.getItem(GUEST_VIEW_KEY));
+        if (cached?.view?.id && cached.expires > Date.now()) {
+          showGuestView(cached.view);
+          return;
+        }
+      } catch {
+        // An expired or incomplete view can be opened again with the event login.
+      }
+      sessionStorage.removeItem(GUEST_VIEW_KEY);
+      sessionStorage.removeItem(ACTIVE_GALLERY_SESSION_KEY);
+    }
+
+    gateForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const login = gateLogin.value.trim();
+      const password = gatePass.value.trim();
+      if (!login || !password) {
         gateError.textContent = "Digite o login e a senha do evento.";
         return;
       }
-
-      const found = allGalleries.find((item) => {
-        return normalizeCredential(item.guestLogin) === login && String(item.guestPassword || "").trim() === pass;
-      });
-
-      if (found) {
-        selectGalleryEvent(found.id, true);
+      const button = gateForm.querySelector('button[type="submit"]');
+      button.disabled = true;
+      gateError.textContent = "Abrindo sua galeria…";
+      try {
+        const response = await fetch("/api/galeria", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          cache: "no-store",
+          body: JSON.stringify({ login, password })
+        });
+        if (response.status === 401) {
+          gateError.textContent = "Login ou senha incorretos. Confira os dados enviados pela equipe.";
+          gatePass.select();
+          return;
+        }
+        if (!response.ok) throw new Error("gallery_unavailable");
+        const view = await response.json();
+        showGuestView(view);
+        gatePass.value = "";
         gateError.textContent = "";
-        return;
+        try {
+          sessionStorage.setItem(GUEST_VIEW_KEY, JSON.stringify({ view, expires: Date.now() + 15 * 60_000 }));
+        } catch {
+          // Large galleries can still be viewed for the lifetime of the page.
+        }
+      } catch {
+        gateError.textContent = "Não foi possível abrir a galeria agora. Tente novamente.";
+      } finally {
+        button.disabled = false;
       }
-
-      gateError.textContent = "Login ou senha incorretos. Confira os dados enviados pela equipe.";
-      gatePass.select();
     });
 
     function openLightbox(index) {
@@ -2083,7 +2139,7 @@
     function buildPayloadFromAdmin(existingImages = []) {
       return {
         guestLogin: document.getElementById("adm-login").value.trim(),
-        casal: document.getElementById("adm-casal").value.trim() || "Evento BLPRODUÇÕES",
+        casal: document.getElementById("adm-casal").value.trim() || "Evento LYBRE Studio",
         dataLocal: document.getElementById("adm-data-local").value.trim() || "Evento privado",
         mediaType: normalizeMediaType(document.getElementById("adm-media-type").value),
         guestPassword: document.getElementById("adm-senha").value.trim(),
@@ -2317,7 +2373,7 @@ Isso remove o evento do Firestore e ele não aparecerá mais para convidados.`);
       if (event.key === "ArrowLeft") prevLightbox();
     });
 
-    window.addEventListener("load", () => loadAllGalleries(false));
+    restoreGuestView();
   </script>
 </body>
 </html>

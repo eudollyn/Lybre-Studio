@@ -3,16 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BLPRODUÇÕES | Direção Visual</title>
+  <title>LYBRE Studio | Audiovisual com propósito</title>
+  <script>
+    const entryUrl = new URL(location.href);
+    const legacyPage = entryUrl.searchParams.get("pagina");
+    if (legacyPage === "estudio" || legacyPage === "galeria") {
+      const name = legacyPage === "estudio" ? "quem-somos.html" : "galeria-casamento.html";
+      const destination = new URL(name, entryUrl);
+      entryUrl.searchParams.delete("pagina");
+      destination.search = entryUrl.search;
+      destination.hash = entryUrl.hash;
+      location.replace(destination.href);
+    }
+  </script>
 
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="icon" type="image/svg+xml" href="assets/lybre/lybre-monograma.svg">
+  <link rel="apple-touch-icon" href="assets/lybre/lybre-monograma.svg">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
 
-  <meta name="description" content="Story maker, conteúdos estratégicos e estética cinematográfica.">
-  <meta property="og:title" content="BLPRODUÇÕES | Direção Visual">
+  <meta name="description" content="Estúdio audiovisual. Filmes, eventos e estratégia visual para histórias que merecem ser vistas.">
+  <meta property="og:title" content="LYBRE Studio | Direção Visual">
   <meta property="og:description" content="Transformando ideias em narrativas visuais de alto impacto.">
-  <meta property="og:image" content="logo.png">
+  <meta property="og:image" content="https://blproducoes.vercel.app/logo.png">
   <meta property="og:type" content="website">
   
   <style>
@@ -1694,10 +1706,14 @@
       }
     }
   </style>
-</head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap">
+  
+<link rel="stylesheet" href="assets/lybre/site.css"></head>
 
-<body>
-  <div id="preloader"><span>BLPRODUÇÕES</span></div>
+<body class="lybre-home camera-ready lybre-editorial">
+  <div id="preloader"><span>LYBRE Studio</span></div>
   <div class="noise"></div>
   <div class="toast-wrap" id="toastWrap"></div>
 
@@ -1708,7 +1724,7 @@
       <div class="admin-head">
         <div>
           <p class="section-tag">Área interna</p>
-          <h2>Painel BLPRODUÇÕES</h2>
+          <h2>Painel LYBRE Studio</h2>
         </div>
         <button class="btn btn-secondary" onclick="logoutAdmin()">Sair</button>
       </div>
@@ -1779,11 +1795,8 @@
   <header>
     <div class="container nav-content">
       <div class="logo-wrap">
-        <div class="logo-circle"><img src="logo.png" alt="BLPRODUÇÕES"></div>
-        <div class="brand-mini">
-          BLPRODUÇÕES<br>
-          DIREÇÃO VISUAL
-        </div>
+        <div class="logo-circle"><img src="assets/lybre/lybre-monograma.svg" alt="LYBRE Studio"></div>
+        <div class="brand-mini">LYBRE<span>ESTÚDIO AUDIOVISUAL</span></div>
       </div>
 
       <div class="nav-actions">
@@ -1796,55 +1809,60 @@
   </header>
 
   <main>
-    <section class="container hero">
+    <section class="container hero" aria-labelledby="lybre-titulo">
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 class="parallax-text" data-speed="-2">Além</h1>
-          <h1 class="parallax-text" data-speed="1.5">Da</h1>
-          <h1 class="parallax-text" data-speed="-1">Lente</h1>
-
-          <p class="hero-description">
-            Story maker, vídeos curtos, conteúdos estratégicos e cobertura de eventos
-            com estética cinematográfica, identidade e padrão profissional.
-          </p>
-
+          <p class="lybre-hero-label"><span>01</span> O olhar da LYBRE</p>
+          <h1 id="lybre-titulo">Histórias reais.<br><em>Imagens com<br class="hero-break"> propósito.</em></h1>
+          <p class="hero-description">Filmes, marcas e momentos que merecem permanecer.</p>
           <div class="hero-cta">
-            <a href="https://wa.me/5531985534292" target="_blank" class="btn btn-primary">Falar no WhatsApp</a>
-            <a href="#trabalhos" class="btn btn-secondary">Ver trabalhos</a>
-          </div>
-        </div>
-
-        <div class="hero-side">
-          <div class="hero-card">
-            <small>Quem somos</small>
-            <strong>Brenda e Lydia, técnica e gestão trabalhando juntas.</strong>
-            <p>Uma parceria estratégica que une captação, edição, organização operacional e transparência em cada projeto.</p>
-          </div>
-
-          <div class="hero-card">
-            <small>Nosso diferencial</small>
-            <strong>Estética cinematográfica com entrega rápida e padrão profissional.</strong>
-            <p>Cada produção é pensada para gerar presença, conexão e impacto visual com soluções alinhadas às metas do cliente.</p>
+            <a href="#trabalhos" class="btn btn-primary">Ver trabalhos <svg class="lybre-arrow" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 3l9 9m0-7v7H5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <a href="https://wa.me/5531985534292" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Conversar sobre um projeto</a>
           </div>
         </div>
       </div>
+      <div class="lybre-depth" aria-hidden="true">LYBRE</div><span class="hero-take" aria-hidden="true">LYBRE / VISUAL STUDIES <i></i> 01</span>
+      <div class="lybre-meta"><strong>Que Ele seja visto.</strong><span>Estúdio audiovisual · Belo Horizonte</span><a href="#trabalhos">Explorar o portfólio ↓</a></div>
     </section>
 
     <div class="marquee-wrap">
-      <div class="marquee">
-        <span class="m-solid">SONHOS ATRAVÉS DO NOSSO OLHAR •</span>
-        <span class="m-stroke">BLPRODUÇÕES •</span>
-        <span class="m-solid">SONHOS ATRAVÉS DO NOSSO OLHAR •</span>
-        <span class="m-stroke">BLPRODUÇÕES •</span>
-      </div>
+      <div class="marquee"><span>Filmes</span><span aria-hidden="true">✦</span><span>Marcas</span><span aria-hidden="true">✦</span><span>Casamentos</span><span aria-hidden="true">✦</span><span>Eventos</span></div>
     </div>
+
+    
+
+    <section id="trabalhos" class="container work-section">
+      <div class="work-toolbar">
+        <div>
+          <span class="section-tag">02 / Portfólio</span>
+          <h2 class="section-title" style="margin-bottom:10px;">Em cena.</h2>
+          <p class="section-copy">Escolha um trabalho nos créditos e abra a história completa.</p>
+        </div>
+
+        <div class="work-actions" role="group" aria-label="Filtrar trabalhos">
+          <button class="filter-chip active" aria-pressed="true" data-filter="all">Todos</button>
+          <button class="filter-chip" aria-pressed="false" data-filter="editorial">Editorial</button>
+          <button class="filter-chip" aria-pressed="false" data-filter="campanha">Campanha</button>
+          <button class="filter-chip" aria-pressed="false" data-filter="ensaio">Ensaio</button>
+        </div>
+      </div>
+
+      <div id="feed-projetos" class="reel-layout">
+        <div class="feed-empty">Sincronizando projetos...</div>
+      </div>
+
+      <div class="load-more-wrap">
+        <button id="loadMoreBtn" class="btn btn-secondary" style="display:none;" onclick="loadMoreProjects()">Carregar mais</button>
+      </div>
+    </section>
+
 
     <section class="container about-teaser" id="quem-somos-home">
       <div class="about-teaser-top">
         <div>
-          <span class="section-tag">Quem somos</span>
-          <h2 class="section-title" style="margin-bottom:10px;">Conheça a BLPRODUÇÕES.</h2>
-          <p class="section-copy">Um resumo rápido da nossa identidade. Para ver tudo, abra a página completa.</p>
+          <span class="section-tag">03 / O estúdio</span>
+          <h2 class="section-title" style="margin-bottom:10px;">A amizade veio antes da câmera.</h2>
+          <p class="section-copy">A BL Produções foi o primeiro capítulo. Hoje, Brenda e Lydia unem olhar audiovisual e gestão para contar histórias reais, com excelência e propósito.</p>
         </div>
 
         <a href="quem-somos.html" class="btn btn-secondary">Abrir página completa</a>
@@ -1895,40 +1913,13 @@
         </div>
       </div>
     </section>
-
-    <section id="trabalhos" class="container work-section">
-      <div class="work-toolbar">
-        <div>
-          <span class="section-tag">Portfólio</span>
-          <h2 class="section-title" style="margin-bottom:10px;">Projetos selecionados.</h2>
-          <p class="section-copy">Clique para abrir o projeto completo em tela cheia.</p>
-        </div>
-
-        <div class="work-actions">
-          <button class="filter-chip active" data-filter="all">Todos</button>
-          <button class="filter-chip" data-filter="editorial">Editorial</button>
-          <button class="filter-chip" data-filter="campanha">Campanha</button>
-          <button class="filter-chip" data-filter="ensaio">Ensaio</button>
-        </div>
-      </div>
-
-      <div id="feed-projetos" class="work-grid">
-        <div class="feed-empty">Sincronizando projetos...</div>
-      </div>
-
-      <div class="load-more-wrap">
-        <button id="loadMoreBtn" class="btn btn-secondary" style="display:none;" onclick="loadMoreProjects()">Carregar mais</button>
-      </div>
-    </section>
-
-
     <section class="container gallery-teaser" id="galeria-privada">
       <div class="gallery-panel">
         <div class="gallery-panel-grid">
           <div class="gallery-panel-copy">
-            <span class="section-tag">Entrega privada</span>
-            <h2 class="section-title" style="margin-bottom:12px;">Galeria digital para eventos.</h2>
-            <p>Uma página reservada para liberar fotos, vídeos e links de download com a identidade da BLPRODUÇÕES. Ideal para casamentos, ensaios, eventos e entregas fechadas aos convidados.</p>
+            <span class="section-tag">04 / Entrega privada</span>
+            <h2 class="section-title" style="margin-bottom:12px;">Depois que as luzes se apagam.</h2>
+            <p>O momento passa, a história fica. Acesse o álbum privado do seu evento com o login enviado pela nossa equipe.</p>
             <div class="gallery-panel-actions">
               <a href="galeria-casamento.html" class="btn btn-primary">Abrir galeria</a>
               <a href="https://wa.me/5531985534292" target="_blank" class="btn btn-secondary">Solicitar acesso</a>
@@ -1959,9 +1950,9 @@
     <section class="container cta-final">
       <div class="cta-panel">
         <div>
-          <span class="section-tag">Próximo projeto</span>
-          <h2 class="section-title" style="margin-bottom:12px;">Quer tirar uma ideia do papel com linguagem forte?</h2>
-          <p>Entre em contato e vamos transformar sua ideia em uma narrativa visual com identidade, qualidade e impacto.</p>
+          <span class="section-tag">05 / Contato</span>
+          <h2 class="section-title" style="margin-bottom:12px;">Vamos ao próximo take?</h2>
+          <p>Conta pra gente o que você quer filmar.</p>
         </div>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap;">
@@ -1979,7 +1970,7 @@
       <a href="quem-somos.html" class="foot-link">Quem somos</a>
       <a href="galeria-casamento.html" class="foot-link">Galeria</a>
     </div>
-    <span class="copyright" onclick="openAdminPortal()">BLPRODUÇÕES © 2026 // ACESSO PRIVADO</span>
+    <span class="copyright" onclick="openAdminPortal()">LYBRE Studio © 2026 // ACESSO PRIVADO</span>
   </footer>
 
   <a href="https://wa.me/5531985534292" target="_blank" class="whatsapp-float">WhatsApp</a>
@@ -2104,47 +2095,54 @@
       });
     }
 
-    function renderFeed() {
-      feed.innerHTML = "";
-
+    let selectedReelId = null;
+    function renderFeed({restoreFocus = false} = {}) {
+      feed.replaceChildren();
       if (!filteredProjects.length) {
-        feed.innerHTML = `<div class="feed-empty">Nenhum projeto encontrado nessa categoria.</div>`;
-        loadMoreBtn.style.display = "none";
-        return;
+        const empty = document.createElement('div');
+        empty.className='feed-empty'; empty.textContent='Nenhum projeto publicado nessa seleção.';
+        feed.append(empty); loadMoreBtn.style.display='none'; return;
       }
-
-      const visibleProjects = filteredProjects.slice(0, visibleCount);
-      const mobile = window.innerWidth < 768;
-
-      visibleProjects.forEach((project, index) => {
-        const item = document.createElement('article');
-        item.className = `work-item ${index % 2 !== 0 ? 'work-right' : ''}`;
-
-        item.innerHTML = `
-          <div class="project-shell">
-            <div class="img-wrapper" onclick="viewProject('${project.id}')">
-              <div class="click-hint">Ver projeto</div>
-              <img src="${optimizeCloudinary(project.images[0], mobile ? 800 : 1400, mobile ? 68 : 78)}" alt="${project.title}" loading="lazy">
-            </div>
-
-            <div class="project-meta">
-              <div class="project-copy">
-                <h3>${project.title}</h3>
-                <p>${project.summary}</p>
-              </div>
-
-              <div class="project-tags">
-                <span class="tag">${project.category}</span>
-                <span class="tag">${project.location}</span>
-                <span class="tag">${project.createdLabel}</span>
-              </div>
-            </div>
-          </div>
-        `;
-        feed.appendChild(item);
+      const visibleProjects=filteredProjects.slice(0,visibleCount);
+      const index=Math.max(0,visibleProjects.findIndex(p=>p.id===selectedReelId));
+      const project=visibleProjects[index]; selectedReelId=project.id;
+      const node=(tag,cls='',value='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=value;return el;};
+      const stage=node('article','reel-stage');
+      const frame=node('button','reel-frame');
+      frame.type='button'; frame.setAttribute('aria-label','Abrir '+project.title);
+      frame.onclick=()=>window.viewProject(project.id);
+      const poster=node('img','reel-photo');
+      const imageHref=optimizeCloudinary(project.images[0],window.innerWidth<768?850:1500,80);
+      try { const link=new URL(imageHref,location.href); if(['https:','http:'].includes(link.protocol))poster.src=link.href; }catch{}
+      poster.alt=''; poster.decoding='async'; poster.loading=index===0?'eager':'lazy';
+      frame.append(poster,node('span','reel-frame-token','Abrir projeto'));
+      const slate=node('div','reel-slate');
+      slate.append(node('p','reel-label',project.category+' / '+project.location),
+        node('h3','reel-project-title',project.title),node('p','reel-summary',project.summary));
+      stage.append(frame,slate);
+      const shelf=node('div','reel-shelf');
+      shelf.append(node('p','reel-label','Índice de trabalhos'));
+      const indexList=node('div','reel-index');indexList.setAttribute('role','group');indexList.setAttribute('aria-label','Escolher projeto');
+      visibleProjects.forEach((entry,i)=>{
+        const b=node('button','reel-select');b.type='button';
+        b.setAttribute('aria-pressed',String(i===index));if(i===index)b.classList.add('active');
+        b.append(node('span','reel-number',String(i+1).padStart(2,'0')),node('span','reel-select-title',entry.title),node('span','reel-select-arrow','→'));
+        b.onclick=()=>{if(entry.id!==selectedReelId){selectedReelId=entry.id;renderFeed({restoreFocus:true});}};
+        indexList.append(b);
       });
-
-      loadMoreBtn.style.display = filteredProjects.length > visibleCount ? "inline-flex" : "none";
+      const controls=node('div','reel-controls');
+      const status=node('p','reel-label',String(index+1).padStart(2,'0')+' / '+String(visibleProjects.length).padStart(2,'0'));
+      status.setAttribute('aria-live','polite');controls.append(status);
+      for(const [dir,label,char] of [[-1,'Projeto anterior','←'],[1,'Próximo projeto','→']]){
+        const b=node('button','reel-nav',char);
+        b.type='button';b.setAttribute('aria-label',label);b.disabled=visibleProjects.length<2;
+        b.onclick=()=>{selectedReelId=visibleProjects[(index+dir+visibleProjects.length)%visibleProjects.length].id;renderFeed();feed.querySelector('[aria-label="'+label+'"]')?.focus({preventScroll:true});};
+        controls.append(b);
+      }
+      shelf.append(indexList,controls);
+      feed.append(stage,shelf);
+      loadMoreBtn.style.display=filteredProjects.length>visibleCount?'inline-flex':'none';
+      if(restoreFocus)indexList.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
     }
 
     function applyFilter() {
@@ -2153,6 +2151,7 @@
         return (project.category || "").toLowerCase().includes(activeFilter);
       });
 
+      selectedReelId = null;
       visibleCount = 4;
       renderFeed();
     }
@@ -2164,7 +2163,8 @@
 
     document.querySelectorAll('[data-filter]').forEach(btn => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('[data-filter]').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+        btn.setAttribute('aria-pressed','true');
         btn.classList.add('active');
         activeFilter = btn.dataset.filter;
         applyFilter();
@@ -2182,10 +2182,9 @@
           if (data.images.length) allProjects.push(data);
         });
 
-        console.log("Projetos carregados:", allProjects);
 
-        filteredProjects = [...allProjects];
-        renderFeed();
+
+        applyFilter();
         renderManageList();
       } catch (error) {
         console.error(error);
@@ -2518,9 +2517,7 @@ window.resetAdminForm = function() {
       });
     }
 
-    window.addEventListener('resize', () => {
-      renderFeed();
-    });
+
 
     window.addEventListener('scroll', () => {
       const s = window.pageYOffset;
@@ -2589,5 +2586,6 @@ window.resetAdminForm = function() {
       }, 500);
     });
   </script>
+<script src="assets/lybre/movimento.js" defer></script>
 </body>
 </html>
